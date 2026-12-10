@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Pre-submit audio + caption check for producer cuts (Bayu approved Nov 29, 2026).
+"""Pre-submit audio + caption check for producer cuts (approved rule, Nov 29, 2026).
 
 Adds to the Nov 24 three-check rule (hands, hard-word STT, producer frame sheet),
-which stays. Run this before handing a cut to Strawberry/Kiwi.
+which stays. Run this before handing a cut to Verifier 1 or Verifier 2.
 
 Checks:
   (a) audio tail at end of file: no clipped speech or abrupt cut, no long dead

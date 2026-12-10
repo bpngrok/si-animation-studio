@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""precheck_build_v1.py - automatic pre-check to run on every build BEFORE Strawberry.
+"""precheck_build_v1.py - automatic pre-check to run on every build BEFORE Verifier 1.
 
 Usage:
   precheck_build_v1.py BUILD_DIR_OR_MP4 [--caption FILE] [--script FILE ...]
@@ -259,7 +259,7 @@ def main():
         md = os.path.join(outdir, f"{stem}.PRECHECK_{k}.md"); k += 1
     now = datetime.datetime.now().strftime("%Y-%m-%d %H:%M %Z").strip()
     with open(md, "x", encoding="utf-8") as fh:
-        fh.write(f"# PRECHECK {verdict}: {stem}\n\nRun {now} PT by precheck_build_v1.py (pre-Strawberry auto-check; not a replacement for Strawberry's QA, STT or visual review).\n\n"
+        fh.write(f"# PRECHECK {verdict}: {stem}\n\nRun {now} PT by precheck_build_v1.py (pre-Verifier-1 auto-check; not a replacement for Verifier 1's QA, STT or visual review).\n\n"
                  f"- Target: `{tgt}`\n- Video: `{mp4}`\n- Caption: `{cap}`\n- Claim-scanned text: {', '.join('`'+os.path.basename(f)+'`' for f in claim_files) or 'none'}\n\n"
                  f"**Result: {verdict}** ({flags} flag(s))\n\n```\n" + "\n".join(out_lines) + "\n```\n")
     print(f"wrote {md}")

@@ -1,8 +1,8 @@
 # Video pre-submit audio + caption check
 
-`scripts/video_presubmit_check.py` is the automatic gate producers run before submitting a cut to Strawberry or Kiwi.
+`scripts/video_presubmit_check.py` is the automatic gate producers run before submitting a cut to Verifier 1 or Verifier 2.
 
-This **adds to** Bayu's Nov 24 three-check rule (hands sweep, hard-word STT / listen-check, producer frame sheet). The three checks stay. This does not replace them.
+This **adds to** the owner's Nov 24 three-check rule (hands sweep, hard-word STT / listen-check, producer frame sheet). The three checks stay. This does not replace them.
 
 ```
 python3 scripts/video_presubmit_check.py <video>

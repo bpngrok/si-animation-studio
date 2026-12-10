@@ -144,7 +144,7 @@ def main():
     add("frame continuity (props/hands/identity)", "MANUAL", "producer frame sheet every 1s around cuts")
     if a.log_render:
         add("render time log", "INFO", f"append to <series>/RENDER-LOG.md: {a.log_render[2]} | {a.log_render[0]} -> {a.log_render[1]} PT | {Path(v).name}")
-    else: add("render time log", "MANUAL", "Bayu rule 2026-10-20: log start/end/duration PT + episode + output name in RENDER-LOG.md (pass --log-render START END EPISODE to print the line)")
+    else: add("render time log", "MANUAL", "Owner rule 2026-10-20: log start/end/duration PT + episode + output name in RENDER-LOG.md (pass --log-render START END EPISODE to print the line)")
     fails = [c for c in R["checks"] if c["status"] == "FAIL"]
     R["verdict"] = "FIX" if fails else "PASS (manual items remain)"
     if a.json: print(json.dumps(R, indent=1))
