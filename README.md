@@ -4,7 +4,7 @@ SI Animation Studio is a set of skills, rules and check scripts for making phone
 
 The studio makes the video and writes the caption. **The owner posts.** Nothing is posted, uploaded or submitted without the owner's explicit approval.
 
-> This repository is **private** (owner: `bpngrok`). It holds the know-how only. Finished videos and large reference clips are not included.
+> This repository is **private** for now. It holds the studio's know-how plus a few short finished example videos in `examples/videos/`.
 
 ## What's inside
 
@@ -33,6 +33,7 @@ si-animation-studio/
 │   └── README-video-presubmit.md
 └── examples/
     ├── prompts/                              # two-take army-and-warlord prompts written in the movie-motion template
+    ├── videos/                               # four short finished example videos (see Examples)
     └── stills/                               # two small contact sheets from the motion-reference clips
 ```
 
@@ -69,6 +70,17 @@ A suggested per-series project layout:
     ├── qa/                frame sheets, seam checks, self-check output
     └── final/             master + phone share copy + CAPTION.txt
 ```
+
+## Examples
+
+Four short finished videos the creator picked, in `examples/videos/` (all 16:9, 720x406, H.264 + AAC, about 10 MB together):
+
+- `swordswoman-temple-duel-samurai-15s.mp4`: 15 s cinematic 3D action. A black-haired swordswoman in a dark kimono fights armored samurai warriors and a purple-lit mechanical samurai in a rainy temple courtyard, with red energy slashes.
+- `elf-swordswoman-shrine-duel-15s.mp4`: 15 s anime action. An orange-haired elf swordswoman in a navy school-style uniform duels an armored ninja with a katana in a moonlit shrine lined with cherry blossoms.
+- `anime-barista-latte-art-sneeze-30s.mp4`: 30 s anime comedy. A cool blond barista makes a swan latte art for a customer, then sneezes and blows the foam onto the customer's nose.
+- `pov-monster-creature-battle-45s.mp4`: 45 s cinematic creature battle in a widescreen letterboxed frame. Giant monsters trade energy blasts and explosions in a burning, ruined city, ending in a fade to white.
+
+Two small contact sheets from the motion-reference clips are in `examples/stills/`, and two example prompts are in `examples/prompts/`.
 
 ## Check scripts
 
