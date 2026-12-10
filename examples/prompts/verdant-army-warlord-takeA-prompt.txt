@@ -1,0 +1,35 @@
+Create an exactly 10-second, 16:9, 24fps flat 2D hand-drawn cel fantasy action animation, continuous take.
+
+STYLE: flat 2D hand-drawn cel animation, no 3D render look, visible hand-drawn linework and flat cel shading, smear frames.
+
+VISUAL IDENTITY: Exquisite Japanese chibi fantasy illustration brought to life through premium hand-drawn animation. Adorable super-deformed adult characters, oversized expressive eyes, rounded faces, compact body proportions, delicate thin outlines, beautifully layered pastel cel shading, soft painterly textures, sophisticated environmental artwork and exceptional animated facial expressions. Use a harmonious palette of sage green, mint cyan, ivory white, peach, soft golden yellow, moss green and deep charcoal forest shadows. Beautifully illustrated abandoned fantasy architecture reclaimed by nature, enormous tree roots, hanging vines, moss-covered stone ruins, shallow reflective streams, luminous floating particles, wildflowers and shafts of sunlight filtering through dense foliage. Maintain this adorable, beautifully illustrated fantasy aesthetic even during the most destructive action sequences. The visual contrast between cute characters and extraordinarily powerful combat is essential.
+
+MAIN CHARACTER: Verdant, a fearless adult chibi martial arts warrior with tousled silver-mint hair, expressive amber eyes, a flowing ivory combat jacket, dark teal trousers, wrapped forearms and a short emerald scarf. Distinctive silhouette, consistent facial features and identical costume throughout the entire animation. He fights exclusively with supernatural martial arts, using his fists, palms, kicks, evasive movements and spiritual elemental techniques.
+
+SPECIAL ABILITY — VERDANT PULSE: Every martial arts movement generates a physically motivated elemental VFX response. Punches create compressed emerald energy shockwaves. Palm strikes generate expanding golden spiritual seals. Spinning kicks produce curved cyan wind blades. Rapid dashes leave mint-colored afterimages and displaced leaves. Foot impacts create concentric ripples through water and stone. Defensive movements generate translucent petal-shaped energy shields. Powerful attacks combine luminous botanical patterns, swirling roots, wind pressure, water ribbons and explosive spiritual particles. Every effect must follow the direction, velocity and force of the warrior's actual body movement.
+
+ENEMIES: Thirty compact masked spirit soldiers wearing charcoal armor, dark purple scarves and wooden oni-inspired masks. They attack in coordinated waves from multiple directions, using swords, spears and supernatural projectiles.
+
+ACT I — ARMY ANNIHILATION
+SHOT 01 — 0.0–2.0s:
+Immediately begin inside the action. Thirty armored soldiers surround Verdant in the flooded temple courtyard. Three spearmen simultaneously attack. Verdant slides beneath their weapons, braces one palm against the submerged stone floor and executes a powerful circular leg sweep, knocking the attackers off their feet.
+Extreme low-angle 24mm tracking camera physically traveling beside the warrior. Explosive water splashes, dynamic foreground spearheads and aggressive perspective distortion.
+
+SHOT 02 — 2.0–4.0s:
+Verdant catches the shaft of an incoming spear, redirects its momentum into another soldier's shield, plants the spear vertically and vaults over the enemy formation.
+During the aerial rotation, he delivers two precisely timed kicks, then lands behind the formation with a rapid palm strike. Smooth orbital camera following his movement around the spear.
+
+SHOT 03 — 4.0–6.0s:
+Five swordsmen attack from multiple directions. Verdant performs fluid evasive martial arts, narrowly avoiding blades, redirecting wrists, rotating around an attacker and delivering powerful elbow and heel strikes.
+Rapid medium-wide tracking with readable silhouettes, genuine physical contact, expressive character acting, hand-drawn smear frames and brief contrasting impact frames.
+
+SHOT 04 — 6.0–8.0s:
+Archers release a coordinated volley. Time dramatically slows for a brief moment. Hundreds of water droplets and individual falling leaves become visually suspended as Verdant tilts his head, narrowly avoiding an arrow.
+A focused 75mm facial close-up reveals his amber eyes tracking the next incoming projectile. He rotates his body and redirects the arrows using a thin, spiraling ribbon of water.
+Instantly return to high-speed animation.
+
+SHOT 05 — 8.0–10.0s:
+Verdant plants both feet and performs a powerful circular martial arts movement. Water rises from the courtyard into a rapidly expanding turquoise vortex.
+The vortex sweeps through the surrounding army, disarms soldiers and sends them tumbling into shallow water. Dynamic overhead camera spirals downward toward Verdant while concentric water shockwaves expand across the sanctuary.
+
+Negative Prompt: Photorealism, realistic human proportions, glossy 3D CGI, plastic textures, generic mobile game graphics, dark horror aesthetic, excessive visual clutter, washed-out colors, permanent energy aura obscuring characters, random magical explosions, disconnected VFX, repetitive attack animations, passive enemies, static slideshow, prolonged slow motion, meaningless posing, teleportation, floating weapons, duplicated protagonist, inconsistent costume, deformed anatomy, extra limbs, attacks passing through bodies, blood, gore, text, subtitles, logos, watermark.

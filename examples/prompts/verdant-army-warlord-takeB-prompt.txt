@@ -1,0 +1,35 @@
+Create an exactly 8-second, 16:9, 24fps flat 2D hand-drawn cel fantasy action animation, continuous take, starting exactly on the provided first frame.
+
+STYLE: flat 2D hand-drawn cel animation, no 3D render look, visible hand-drawn linework and flat cel shading, smear frames.
+
+VISUAL IDENTITY: Exquisite Japanese chibi fantasy illustration brought to life through premium hand-drawn animation. Adorable super-deformed adult characters, oversized expressive eyes, rounded faces, compact body proportions, delicate thin outlines, beautifully layered pastel cel shading, soft painterly textures, sophisticated environmental artwork and exceptional animated facial expressions. Use a harmonious palette of sage green, mint cyan, ivory white, peach, soft golden yellow, moss green and deep charcoal forest shadows. Beautifully illustrated abandoned fantasy architecture reclaimed by nature, enormous tree roots, hanging vines, moss-covered stone ruins, shallow reflective streams, luminous floating particles, wildflowers and shafts of sunlight filtering through dense foliage. Maintain this adorable, beautifully illustrated fantasy aesthetic even during the most destructive action sequences. The visual contrast between cute characters and extraordinarily powerful combat is essential.
+
+MAIN CHARACTER: Verdant, a fearless adult chibi martial arts warrior with tousled silver-mint hair, expressive amber eyes, a flowing ivory combat jacket, dark teal trousers, wrapped forearms and a short emerald scarf. Distinctive silhouette, consistent facial features and identical costume throughout the entire animation. He fights exclusively with supernatural martial arts, using his fists, palms, kicks, evasive movements and spiritual elemental techniques.
+
+SPECIAL ABILITY — VERDANT PULSE: Every martial arts movement generates a physically motivated elemental VFX response. Punches create compressed emerald energy shockwaves. Palm strikes generate expanding golden spiritual seals. Spinning kicks produce curved cyan wind blades. Rapid dashes leave mint-colored afterimages and displaced leaves. Foot impacts create concentric ripples through water and stone. Defensive movements generate translucent petal-shaped energy shields. Powerful attacks combine luminous botanical patterns, swirling roots, wind pressure, water ribbons and explosive spiritual particles. Every effect must follow the direction, velocity and force of the warrior's actual body movement.
+
+ACT II — THE COLOSSAL WARLORD (continues directly from the first frame; same flooded temple courtyard, same Verdant)
+WARLORD DESIGN (identical in every shot, same enormous scale, about three times Verdant's height): a colossal armored warlord in dark charcoal plate armor with a horned helm, broad shoulders, and a giant war hammer with a stone head that glows with crimson runes.
+
+SHOT 06 — 0.0–2.0s:
+A colossal war hammer suddenly crashes into the vortex, splitting it apart. An enormous armored warlord steps through the resulting wall of water.
+The impact fractures the courtyard. Verdant is pushed backward by the pressure wave, dragging both shoes through the flooded stone floor.
+Dramatic low-angle reveal emphasizing the overwhelming size difference. Crimson runes illuminate across the hammer.
+
+SHOT 07 — 2.0–4.0s:
+The warlord attacks with a devastating horizontal hammer swing. Verdant slides beneath the enormous weapon, pivots around the giant's leg and delivers a concentrated spinning kick against the armor.
+The armored giant barely moves, then immediately counters with a powerful backhand that launches Verdant across the courtyard.
+The camera rapidly tracks Verdant through falling debris, preserving his exact trajectory and momentum.
+
+SHOT 08 — 4.0–6.0s:
+Verdant crashes against a moss-covered stone pillar. The pillar cracks under the impact.
+Before he can recover, the warlord leaps forward and raises his hammer for a devastating overhead strike. Verdant's eyes widen briefly before his expression becomes intensely focused.
+Dramatic 50mm close-up followed by a sudden low-angle perspective shift toward the descending hammer.
+
+SHOT 09 — 6.0–8.0s:
+EXTREME CINEMATIC SLOW MOTION.
+The enormous hammer descends toward Verdant. He narrowly twists his body sideways, allowing the hammerhead to pass within inches of his face.
+Show highly detailed airborne water droplets, floating stone fragments, whipping scarf fabric and visible reflections across the giant weapon.
+The hammer strikes the pillar instead, instantly shattering it.
+
+Negative Prompt: Photorealism, realistic human proportions, glossy 3D CGI, plastic textures, generic mobile game graphics, dark horror aesthetic, excessive visual clutter, washed-out colors, permanent energy aura obscuring characters, random magical explosions, disconnected VFX, repetitive attack animations, passive enemies, static slideshow, prolonged slow motion, meaningless posing, teleportation, floating weapons, duplicated protagonist, inconsistent costume, deformed anatomy, extra limbs, attacks passing through bodies, blood, gore, text, subtitles, logos, watermark., 3D render look
