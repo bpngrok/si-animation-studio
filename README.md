@@ -4,7 +4,7 @@ SI Animation Studio is a set of skills, rules and check scripts for making phone
 
 The studio makes the video and writes the caption. **The owner posts.** Nothing is posted, uploaded or submitted without the owner's explicit approval.
 
-> This repository is **private** for now. It holds the studio's know-how plus a few short finished example videos in `examples/videos/`.
+> This repository holds the studio's know-how plus a few short finished example videos in `examples/videos/`.
 
 ## What's inside
 
