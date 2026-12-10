@@ -1,4 +1,4 @@
-# Movie-Motion Prompt Template v1 (Bayu-approved Dec 2, 2026 9:46 PM PT)
+# Movie-Motion Prompt Template v1 (Approved rule, Dec 2, 2026 9:46 PM PT)
 Reference clip: <reference-video-not-included> (contact sheet: examples/stills/chibi-verdant-pulse-15s-contact-sheet.jpg) ("now it's more like a movie, that's the way I want it to move").
 
 ## Why it works
@@ -17,7 +17,7 @@ Reference clip: <reference-video-not-included> (contact sheet: examples/stills/c
 6. CLIMAX / BOSS: scale, design, weight/momentum.
 7. NEGATIVE PROMPT: wrong styles, plus anti-stiffness list (static slideshow, prolonged slow motion, meaningless posing, teleportation, random/disconnected VFX, repetitive animations, passive characters), consistency errors (duplicated hero, inconsistent costume, deformed anatomy, extra limbs, attacks passing through bodies), and text/subtitles/logos/watermark.
 
-## Bayu's original prompt (verbatim reference)
+## The creator's original prompt (verbatim reference)
 Create an exactly 15-second, 16:9, 24fps, breathtaking high-budget 2D chibi fantasy action animation featuring one exceptionally powerful martial arts warrior battling thirty enemy soldiers before confronting a colossal final boss during the last five seconds.
 
 VISUAL IDENTITY: Exquisite Japanese chibi fantasy illustration brought to life through premium hand-drawn animation. Adorable super-deformed adult characters, oversized expressive eyes, rounded faces, compact body proportions, delicate thin outlines, beautifully layered pastel cel shading, soft painterly textures, sophisticated environmental artwork and exceptional animated facial expressions. Use a harmonious palette of sage green, mint cyan, ivory white, peach, soft golden yellow, moss green and deep charcoal forest shadows. Beautifully illustrated abandoned fantasy architecture reclaimed by nature, enormous tree roots, hanging vines, moss-covered stone ruins, shallow reflective streams, luminous floating particles, wildflowers and shafts of sunlight filtering through dense foliage. Maintain this adorable, beautifully illustrated fantasy aesthetic even during the most destructive action sequences. The visual contrast between cute characters and extraordinarily powerful combat is essential.

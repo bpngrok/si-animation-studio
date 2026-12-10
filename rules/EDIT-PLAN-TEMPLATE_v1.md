@@ -1,4 +1,4 @@
-# Edit plan (send before a costly render; nothing is generated or rendered until Bayu's yes for talking-head or simple Shorts)
+# Edit plan (send before a costly render; nothing is generated or rendered until the owner's yes for talking-head or simple Shorts)
 
 Copy this block, fill every line, send it. "Unknown" is a valid answer; guessing is not.
 
@@ -17,6 +17,6 @@ Cheaper alternative considered: <still-hold / reuse clip / shorter / fewer shots
 Hard no-list check (props, claims, names that must not appear): 
 Checks that will run: video_self_check.py, hands sweep, hard-word listen, frame sheet, lip-sync (if speech)
 Render log: RENDER-LOG.md entry will be written (start, end, duration PT)
-Publish: not part of this plan; Bayu approves any post or upload separately.
-Approval needed: yes (talking-head / simple Short)  |  no (approved series format: send to Strawberry as a one-liner)
+Publish: not part of this plan; the owner approves any post or upload separately.
+Approval needed: yes (talking-head / simple Short)  |  no (approved series format: send to Verifier 1 as a one-liner)
 ```

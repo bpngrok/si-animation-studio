@@ -1,6 +1,6 @@
 # Kitchen QA gates (from EP37 verifier FIX) — apply to EP38–EP45
 
-Lessons from the 2026-11-24 EP37 pre-check. Follow these before spending I2V and before any cut is called final or handed to Kiwi/Strawberry.
+Lessons from the 2026-11-24 EP37 pre-check. Follow these before spending I2V and before any cut is called final or handed to Verifier 2 or Verifier 1.
 
 1. **Loudness.** Mix from a clean pre-limiter wav (`mix_*_pre.wav`). `loudnorm` linear mode can miss the target when LRA is high — use a chain that actually lands, then verify **after AAC** with ebur128: about **−15 LUFS**, **TP ≤ −1.5 dBTP**. If the limited wav itself hits 0 dBFS, do not encode it. Do not treat a quiet integrated level as a reason to raise a limiter that will clip.
 
@@ -12,7 +12,7 @@ Lessons from the 2026-11-24 EP37 pre-check. Follow these before spending I2V and
 
 5. **Tool identity.** If tongs become a spoon (or any tool morphs mid-shot), reject and regenerate. Sweep every frame.
 
-6. **Hands / producer check.** Sweep every frame for fingers in shot, extra digits, or morphing; crop or regenerate. Build a producer frame sheet and inspect it yourself. One SI video review is not enough. Note all three Bayu checks (hands, hard-word STT, producer sheet) in the episode QA note.
+6. **Hands / producer check.** Sweep every frame for fingers in shot, extra digits, or morphing; crop or regenerate. Build a producer frame sheet and inspect it yourself. One SI video review is not enough. Note all three owner checks (hands, hard-word STT, producer sheet) in the episode QA note.
 
 7. **RENDER-LOG.** Record the **successful** encode that actually wrote the files: true start, end, and duration, status `ok`. Failed attempts stay in the log as FAIL, but must not be the last word when a later run wrote the cut. Log only after the write, with real clock times.
 
@@ -28,5 +28,5 @@ Lessons from the 2026-11-24 EP37 pre-check. Follow these before spending I2V and
 13. **Runtime (EP38 onward).** Land about **30–40 s**. Prefer a complete action over a mid-flip cut; if the cut is running long, drop a talk beat or tighten a hold, not a finish.
 14. **No teal knife flashes.** Do not let a knife, blade, or metal tool pick up a teal/cyan neon glint or change color mid-shot. If a flash appears, crop, recut, or regenerate.
 
-15. **Pre-submit audio and caption check (added Nov 29, 2026, Bayu approved; this adds to the Nov 24 three-check rule, which stays).** Before handing a cut to Strawberry or Kiwi, run `python3 scripts/video_presubmit_check.py <video>`. It must PASS on (a) the audio tail at end of file (no clipped speech or abrupt cut, no long dead tail; the script reports the last-speech-to-end gap), (b) splice clicks, and (c) caption timing against audio when an `.srt` or `.ass` is beside the video or passed in (flag drift > 0.3s). A FIX is not a submit. The three Bayu checks (hands, hard-word STT, producer frame sheet) still apply.
+15. **Pre-submit audio and caption check (added Nov 29, 2026, approved rule; this adds to the Nov 24 three-check rule, which stays).** Before handing a cut to Verifier 1 or Verifier 2, run `python3 scripts/video_presubmit_check.py <video>`. It must PASS on (a) the audio tail at end of file (no clipped speech or abrupt cut, no long dead tail; the script reports the last-speech-to-end gap), (b) splice clicks, and (c) caption timing against audio when an `.srt` or `.ass` is beside the video or passed in (flag drift > 0.3s). A FIX is not a submit. The three owner checks (hands, hard-word STT, producer frame sheet) still apply.
 

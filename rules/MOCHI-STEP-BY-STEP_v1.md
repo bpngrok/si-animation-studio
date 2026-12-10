@@ -22,7 +22,7 @@ Use WITH GASTRONOMY-PLAYBOOK_v1.md and FLUID-MOTION-PLAYBOOK_v1.md in every Moch
 - HERO: slow push-in or lift of the finished plate.
 Mochi's dialogue lines sit over wider shots between steps; step macros stay mostly sound-led so the technique reads clearly. Her voice stays 0% or faster, no stretching.
 
-## Bayu clarification (2026-10-31 12:13 PM PT)
+## Clarification from the creator (2026-10-31 12:13 PM PT)
 The cooking steps must run THROUGHOUT the whole episode, start to finish, like the burger clip: every shot advances the dish. No long talk-only stretches or montage-only at the end. Mochi's lines play over step shots or short reaction cutaways between steps; the dish visibly progresses from raw ingredients to plated hero across the full runtime.
 
 ## Lessons from @HeyAbhishek "One Last Pizza" (24 s, https://x.com/HeyAbhishek/status/2116531188378865966; ref <reference-video-not-included>)
@@ -33,4 +33,4 @@ The cooking steps must run THROUGHOUT the whole episode, start to finish, like t
 - Warm/cool contrast: cold blue exterior vs warm orange kitchen and fire. Shallow depth of field on every close-up.
 - Music kicks in on a key action (the dough toss). Fast cuts for the steps, longer held shots for the payoff bite and the ending.
 - Layered foley: rain, dough slaps, sizzle, crunch.
-- AVOID its flaws: hands/tools melting into food (ladle, fingers), a ghost hand flashing in the topping montage, a cheese pull clipping through lips, food changing shape mid-hold, stiff gliding background figures. Strawberry checks these in every Mochi QA.
+- AVOID its flaws: hands/tools melting into food (ladle, fingers), a ghost hand flashing in the topping montage, a cheese pull clipping through lips, food changing shape mid-hold, stiff gliding background figures. Verifier 1 checks these in every Mochi QA.

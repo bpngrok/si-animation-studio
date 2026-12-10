@@ -1,6 +1,6 @@
-# Video self-check v1 (2026-12-02). Producers run this BEFORE handing a cut to Strawberry or Kiwi
+# Video self-check v1 (2026-12-02). Producers run this BEFORE handing a cut to Verifier 1 or Verifier 2
 
-Approved by Bayu (t3840u item 7). It adds to, and does not replace: Bayu's Nov 24 three checks (hands sweep, hard-word STT / listen-check, producer frame sheet), `scripts/video_presubmit_check.py`, and `scripts/precheck_build_v1.py` (PRECHECK-RULE_v1.md). Originals are never edited; work on copies.
+Approved rule (Dec 2, 2026). It adds to, and does not replace: the owner's Nov 24 three checks (hands sweep, hard-word STT / listen-check, producer frame sheet), `scripts/video_presubmit_check.py`, and `scripts/precheck_build_v1.py` (PRECHECK-RULE_v1.md). Originals are never edited; work on copies.
 
 ## 0. Run the automatic part (about 2-10 seconds)
 ```
@@ -24,11 +24,11 @@ python3 scripts/video_self_check.py <final.mp4> [--captions file.srt|.ass] [--wo
 - Pull a frame at every speech onset and every plosive (p, b, m) and compare mouth shape to the audio; also the 0.3 s after each line ends. For native-mouth talking shots mark any window where the mouth moves with no audio or audio plays with a closed mouth. Denser sampling (every 0.25 s) in the first and last line.
 - Not applicable for music/SFX-only Shorts (state "n/a: no speech").
 
-## 5. Render time log (Bayu's Oct 20 rule)
+## 5. Render time log (owner's Oct 20 rule)
 Every render: append `EPISODE | start PT | end PT | duration | output file name` to `<series>/RENDER-LOG.md` (the Puppy shop series also keeps `render-log.txt` beside each episode). Use `--log-render` to print the exact line. Costly renders (AI video generation, long assemble) need an edit plan first (section 6).
 
 ## 6. Edit plan before costly renders
-Use `rules/EDIT-PLAN-TEMPLATE_v1.md`. For talking-head or simple Shorts, send Bayu the short plan and wait for his yes before any generation or full render. For series with an approved format (Daily Blossom, puppy Shorts), a one-line plan to Strawberry is enough and no extra wait is needed unless the format changes.
+Use `rules/EDIT-PLAN-TEMPLATE_v1.md`. For talking-head or simple Shorts, send the owner the short plan and wait for their yes before any generation or full render. For series with an approved format (Daily Blossom, puppy Shorts), a one-line plan to Verifier 1 is enough and no extra wait is needed unless the format changes.
 
 ## Hand-off block (paste into the submission)
 ```
